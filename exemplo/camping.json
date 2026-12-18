@@ -1,0 +1,105 @@
+{
+  "sites": [
+    {
+      "name": "Lago Azul Camp",
+      "fee": 40,
+      "water": true,
+      "shade": true,
+      "trail_km": 0.4,
+      "fire": true,
+      "permit": false
+    },
+    {
+      "name": "Serra Alta Wild",
+      "fee": 0,
+      "water": false,
+      "shade": false,
+      "trail_km": 6.0,
+      "fire": false,
+      "permit": true
+    },
+    {
+      "name": "Pinheiral Family Camp",
+      "fee": 65,
+      "water": true,
+      "shade": true,
+      "trail_km": 1.2,
+      "fire": true,
+      "permit": false
+    },
+    {
+      "name": "Rio Claro Eco",
+      "fee": 30,
+      "water": true,
+      "shade": true,
+      "trail_km": 2.0,
+      "fire": false,
+      "permit": true
+    },
+    {
+      "name": "Dunas do Vento",
+      "fee": 25,
+      "water": false,
+      "shade": false,
+      "trail_km": 3.5,
+      "fire": true,
+      "permit": false
+    }
+  ],
+  "gear": [
+    {
+      "name": "2-person tent",
+      "category": "shelter",
+      "weight_g": 2100,
+      "packed": true
+    },
+    {
+      "name": "Sleeping bag 5C",
+      "category": "sleep",
+      "weight_g": 1100,
+      "packed": true
+    },
+    {
+      "name": "Sleeping pad",
+      "category": "sleep",
+      "weight_g": 450,
+      "packed": true
+    },
+    {
+      "name": "Water filter",
+      "category": "water",
+      "weight_g": 180,
+      "packed": true
+    },
+    {
+      "name": "Stove + pot",
+      "category": "food",
+      "weight_g": 620,
+      "packed": true
+    },
+    {
+      "name": "First aid kit",
+      "category": "safety",
+      "weight_g": 300,
+      "packed": true
+    },
+    {
+      "name": "Paper map + compass",
+      "category": "navigation",
+      "weight_g": 120,
+      "packed": false
+    },
+    {
+      "name": "Trash bag",
+      "category": "lnt_bag",
+      "weight_g": 30,
+      "packed": true
+    },
+    {
+      "name": "Biodegradable soap",
+      "category": "lnt_soap",
+      "weight_g": 90,
+      "packed": false
+    }
+  ]
+}
